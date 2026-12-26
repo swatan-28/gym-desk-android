@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Gym Desk</string>
+    <color name="paper">#FAF8F6</color><color name="surface">#FFFFFF</color>
+    <color name="ink">#231F20</color><color name="muted">#625A5C</color>
+    <color name="border">#E9E1E0</color><color name="accent">#A22334</color>
+    <color name="tint">#F9E9EA</color><color name="good">#22624D</color>
+    <style name="Theme.Gym" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item><item name="colorPrimaryVariant">@color/accent</item>
+        <item name="colorSecondary">@color/accent</item><item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">@color/surface</item><item name="colorOnSurface">@color/ink</item>
+        <item name="android:colorBackground">@color/paper</item><item name="android:windowBackground">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="Theme.Gym.Launch" parent="Theme.Gym">
+        <item name="android:windowBackground">@drawable/launch</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <color name="paper">#181617</color><color name="surface">#242122</color>
+    <color name="ink">#FCF5F5</color><color name="muted">#C7BABB</color>
+    <color name="border">#493E41</color><color name="accent">#B93145</color>
+    <color name="tint">#40272C</color><color name="good">#83CFB2</color>
+</resources>
